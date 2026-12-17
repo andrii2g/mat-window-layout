@@ -57,6 +57,7 @@ func TestCalculateRejectsInvalidInputs(t *testing.T) {
 		{"NaN weight", mat, opening, math.NaN()},
 		{"infinite weight", mat, opening, math.Inf(1)},
 		{"zero top border", mat, opening, 120},
+		{"zero top with decimal rounding", Size{300, 400.1}, Size{200, 378.2}, 21.9},
 		{"negative top border", mat, opening, 121},
 	} {
 		t.Run(tt.name, func(t *testing.T) {

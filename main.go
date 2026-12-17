@@ -4,6 +4,7 @@ import (
 	"flag"
 	"fmt"
 	"io"
+	"math"
 	"os"
 	"strconv"
 	"strings"
@@ -76,7 +77,11 @@ func parseSize(text string) (Size, error) {
 	return Size{Width: w, Height: h}, nil
 }
 
-// mm keeps fractional measurements without displaying floating-point noise.
+// Round away subtraction noise in workshop dimensions. Leave very small
+// values intact so a positive border never prints as zero.
 func mm(v float64) string {
+	if rounded := math.Round(v * 1e9); rounded != 0 && !math.IsInf(rounded, 0) {
+		v = rounded / 1e9
+	}
 	return strconv.FormatFloat(v, 'g', 14, 64)
 }

@@ -38,7 +38,9 @@ func Calculate(mat, opening Size, weight float64) (Layout, error) {
 
 	side := (mat.Width - opening.Width) / 2
 	top := (mat.Height - opening.Height - weight) / 2
-	if top <= 0 {
+	// Subtracting decimal lengths can leave a tiny positive remainder for
+	// a zero border. Allow for one floating-point step at the mat height.
+	if top <= mat.Height-math.Nextafter(mat.Height, 0) {
 		return Layout{}, errors.New("bottom weighting must leave a positive top border")
 	}
 	if side <= 0 {
