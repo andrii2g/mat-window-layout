@@ -1,0 +1,6 @@
+/mat-window-layout
+/mat-window-layout.exe
+/layout.svg
+*.test
+*.test.exe
+coverage.out
