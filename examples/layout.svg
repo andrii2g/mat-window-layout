@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364mm" height="528mm" viewBox="-32 -60 364 528"
+     font-family="Arial, Helvetica, sans-serif" font-size="6" fill="#203638">
+  <title>Mat window layout</title>
+  <desc>All dimensions in millimetres. Left 50, right 50, top 50, bottom 70.</desc>
+  <rect id="paper" x="-32" y="-60" width="364" height="528" fill="white"/>
+  <text x="-20" y="-40" font-size="9" font-weight="bold">Mat window layout</text>
+  <text x="320" y="-40" text-anchor="end">Bottom weighting 20 mm</text>
+  <path d="M-20 -31 H320 M-20 430 H320" stroke="#95a5a2" stroke-width="0.4"/>
+  <rect id="mat" x="0" y="0" width="300" height="400" fill="#f2f0e9" stroke="#283638" stroke-width="0.5"/>
+  <rect id="opening" x="50" y="50" width="200" height="280" fill="white" stroke="#00766c" stroke-width="0.6"/>
+  <g transform="translate(150 190)" text-anchor="middle">
+    <text y="-4" fill="#00766c" font-size="5" font-weight="bold" letter-spacing="1">OPENING</text>
+    <text y="8" font-size="9">200 × 280 mm</text>
+  </g>
+  <path d="M50 330 V400 M250 330 V400 M250 50 H300 M250 330 H300"
+        fill="none" stroke="#78908d" stroke-width="0.35" stroke-dasharray="2 1.5"/>
+  <g transform="translate(0 0)" text-anchor="middle">
+    <path d="M0 -2 V-15 M-2 -10 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="150" y="-16">300</text>
+    <path d="M300 -2 V-15 M298 -10 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <path d="M0 -12 H300" stroke="#485f61" stroke-width="0.45"/>
+  </g>
+  <g transform="translate(0 400) rotate(-90)" text-anchor="middle">
+    <path d="M0 -2 V-15 M-2 -10 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="200" y="-16">400</text>
+    <path d="M400 -2 V-15 M398 -10 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <path d="M0 -12 H400" stroke="#485f61" stroke-width="0.45"/>
+  </g>
+  <g transform="translate(0 400)" text-anchor="middle">
+    <path d="M0 2 V15 M-2 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="25" y="21">50</text>
+    <path d="M50 2 V15 M48 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="150" y="21">200</text>
+    <path d="M250 2 V15 M248 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="275" y="21">50</text>
+    <path d="M300 2 V15 M298 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <path d="M0 12 H300" stroke="#485f61" stroke-width="0.45"/>
+  </g>
+  <g transform="translate(300 400) rotate(-90)" text-anchor="middle">
+    <path d="M0 2 V15 M-2 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="35" y="21">70</text>
+    <path d="M70 2 V15 M68 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="210" y="21">280</text>
+    <path d="M350 2 V15 M348 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <text x="375" y="21">50</text>
+    <path d="M400 2 V15 M398 14 l4 -4" stroke="#485f61" stroke-width="0.45"/>
+    <path d="M0 12 H400" stroke="#485f61" stroke-width="0.45"/>
+  </g>
+  <g id="ruler" transform="translate(-20 449)" font-size="5">
+    <text y="-10" font-weight="bold">100 mm print check</text>
+    <path stroke="#203638" stroke-width="0.32" d="M0 0 H100 M0 0 v-6 M1 0 v-2 M2 0 v-2 M3 0 v-2 M4 0 v-2 M5 0 v-4 M6 0 v-2 M7 0 v-2 M8 0 v-2 M9 0 v-2 M10 0 v-6 M11 0 v-2 M12 0 v-2 M13 0 v-2 M14 0 v-2 M15 0 v-4 M16 0 v-2 M17 0 v-2 M18 0 v-2 M19 0 v-2 M20 0 v-6 M21 0 v-2 M22 0 v-2 M23 0 v-2 M24 0 v-2 M25 0 v-4 M26 0 v-2 M27 0 v-2 M28 0 v-2 M29 0 v-2 M30 0 v-6 M31 0 v-2 M32 0 v-2 M33 0 v-2 M34 0 v-2 M35 0 v-4 M36 0 v-2 M37 0 v-2 M38 0 v-2 M39 0 v-2 M40 0 v-6 M41 0 v-2 M42 0 v-2 M43 0 v-2 M44 0 v-2 M45 0 v-4 M46 0 v-2 M47 0 v-2 M48 0 v-2 M49 0 v-2 M50 0 v-6 M51 0 v-2 M52 0 v-2 M53 0 v-2 M54 0 v-2 M55 0 v-4 M56 0 v-2 M57 0 v-2 M58 0 v-2 M59 0 v-2 M60 0 v-6 M61 0 v-2 M62 0 v-2 M63 0 v-2 M64 0 v-2 M65 0 v-4 M66 0 v-2 M67 0 v-2 M68 0 v-2 M69 0 v-2 M70 0 v-6 M71 0 v-2 M72 0 v-2 M73 0 v-2 M74 0 v-2 M75 0 v-4 M76 0 v-2 M77 0 v-2 M78 0 v-2 M79 0 v-2 M80 0 v-6 M81 0 v-2 M82 0 v-2 M83 0 v-2 M84 0 v-2 M85 0 v-4 M86 0 v-2 M87 0 v-2 M88 0 v-2 M89 0 v-2 M90 0 v-6 M91 0 v-2 M92 0 v-2 M93 0 v-2 M94 0 v-2 M95 0 v-4 M96 0 v-2 M97 0 v-2 M98 0 v-2 M99 0 v-2 M100 0 v-6"/>
+    <text x="0" y="7" text-anchor="middle">0</text>
+    <text x="10" y="7" text-anchor="middle">10</text>
+    <text x="20" y="7" text-anchor="middle">20</text>
+    <text x="30" y="7" text-anchor="middle">30</text>
+    <text x="40" y="7" text-anchor="middle">40</text>
+    <text x="50" y="7" text-anchor="middle">50</text>
+    <text x="60" y="7" text-anchor="middle">60</text>
+    <text x="70" y="7" text-anchor="middle">70</text>
+    <text x="80" y="7" text-anchor="middle">80</text>
+    <text x="90" y="7" text-anchor="middle">90</text>
+    <text x="100" y="7" text-anchor="middle">100</text>
+  </g>
+  <g transform="translate(0 444)">
+    <text x="195" y="0">Left to right</text>
+    <text x="195" y="13">Top to bottom</text>
+    <text x="320" y="0" text-anchor="end">50 + 200 + 50 = 300 mm</text>
+    <text x="320" y="13" text-anchor="end">50 + 280 + 70 = 400 mm</text>
+  </g>
+</svg>
